@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stillwater · public showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="banner">Demo with synthetic price bars for fictional tickers. Paper trading only. Not investment advice. No keys, no broker connection.</div>
+  <header class="top">
+    <div>
+      <h1>Stillwater</h1>
+      <p class="muted">Stock study and trading-signal workbench · public showcase</p>
+    </div>
+    <nav id="symbols" class="tabs" aria-label="Sample symbols"></nav>
+  </header>
+
+  <main>
+    <div class="cards" id="stats"></div>
+    <div class="panel">
+      <div class="row"><h2 id="chart-title">Daily chart</h2><span class="muted">Last 120 sessions · candles with 20-day and 50-day averages</span></div>
+      <div id="chart"></div>
+    </div>
+    <div class="grid2">
+      <div class="panel">
+        <h2>Signal checks</h2>
+        <p class="muted">Simplified, illustrative checks. Each one explains itself in plain words.</p>
+        <table id="checks"></table>
+      </div>
+      <div class="panel">
+        <h2>Decision flow</h2>
+        <ol class="steps">
+          <li><b>Market data</b> arrives from providers, with sample data as the fallback.</li>
+          <li><b>Indicators and patterns</b> are computed with deterministic code.</li>
+          <li><b>Research notes</b> add context from news and fundamentals.</li>
+          <li><b>Risk gate</b> checks each idea against risk limits.</li>
+          <li><b>Human approval</b> is required before any paper order.</li>
+          <li><b>Paper broker</b> records the simulated trade and journal.</li>
+        </ol>
+        <div id="gate" class="gate"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Paper replay</h2>
+      <p class="muted">A simple rule replayed on the sample bars: enter when price is above the 20-day average and the 20-day is above the 50-day; exit when price closes below the 20-day. Simulated only.</p>
+      <div class="cards" id="replay-stats"></div>
+      <table id="trades"></table>
+    </div>
+  </main>
+
+  <footer class="muted">Stillwater public showcase · synthetic data · paper trading only · MIT License</footer>
+
+  <script src="data/sample-bars.js"></script>
+  <script src="js/indicators.js"></script>
+  <script src="js/signals.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

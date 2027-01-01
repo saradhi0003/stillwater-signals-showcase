@@ -1,0 +1,12 @@
+{
+  "name": "stillwater-signals-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public-safe demo of Stillwater, a stock study and trading-signal workbench, on synthetic bars.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test",
+    "one-pager": "node docs/render-one-pager.mjs"
+  },
+  "license": "MIT"
+}
