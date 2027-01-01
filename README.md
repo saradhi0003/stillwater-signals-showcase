@@ -2,7 +2,7 @@
 
 Public-safe showcase of a stock study and trading-signal workbench: synthetic daily bars, explained signal checks, and paper-only replay, with no keys and no broker connection.
 
-[![CI](https://img.shields.io/github/actions/workflow/status/saradhi0003/stillwater-signals-showcase/ci.yml?branch=main&label=CI)](https://github.com/saradhi0003/stillwater-signals-showcase/actions)
+[![CI](https://github.com/saradhi0003/stillwater-signals-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/saradhi0003/stillwater-signals-showcase/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Live demo](https://img.shields.io/badge/demo-coming%20soon-lightgrey.svg)](#live-demo)
 
