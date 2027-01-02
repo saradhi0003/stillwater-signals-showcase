@@ -12,7 +12,11 @@ Public-safe showcase of a stock study and trading-signal workbench: synthetic da
 
 This repository is a **public-safe showcase**. Run it locally with the [Quickstart](#quickstart) below. GitHub Pages is not enabled.
 
-<!-- walkthrough: pending real-app recording -->
+## Walkthrough
+
+[![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/stillwater-signals-showcase/blob/main/docs/demo/walkthrough.mp4)
+
+Recorded from the public demo (synthetic data). It shows a stock study on synthetic price bars with candles, 20-day and 50-day averages and indicators, signal checks explained in plain words, and switching between sample tickers.
 
 ![Stillwater demo with synthetic bars](docs/screenshot.png)
 
