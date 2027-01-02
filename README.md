@@ -16,7 +16,7 @@ This repository is a **public-safe showcase**. Run it locally with the [Quicksta
 
 [![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/stillwater-signals-showcase/blob/main/docs/demo/walkthrough.mp4)
 
-Recorded from the public demo (synthetic data). It shows a stock study on synthetic price bars with candles, 20-day and 50-day averages and indicators, signal checks explained in plain words, and switching between sample tickers.
+This walkthrough was recorded from the showcase app running locally with synthetic data. It shows a stock study on synthetic price bars with candles, 20-day and 50-day averages and indicators, signal checks explained in plain words, and switching between sample tickers.
 
 ![Stillwater demo with synthetic bars](docs/screenshot.png)
 
@@ -126,7 +126,6 @@ Do not paste real account data, live quotes, or private strategy code into issue
 
 - Keep this public-safe showcase limited to synthetic bars and illustrative checks
 - Hosted live demo: coming soon
-- Walkthrough recording of the real app: pending
 - Private-app work (strategy library, risk gate internals, broker connections) stays out of this repository
 
 ## One-pager
